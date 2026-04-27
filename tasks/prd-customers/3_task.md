@@ -24,19 +24,19 @@ behavior.
 
 ## Subtasks
 
-- [ ] 3.1 Define create, update, search query, address, and response schemas/DTOs for Customers.
-- [ ] 3.2 Implement normalization helpers for email, optional strings, URL fields, phone, contact,
+- [x] 3.1 Define create, update, search query, address, and response schemas/DTOs for Customers.
+- [x] 3.2 Implement normalization helpers for email, optional strings, URL fields, phone, contact,
   and address fields.
-- [ ] 3.3 Implement `CreateCustomerUseCase` with required fields, owner verification, duplicate
+- [x] 3.3 Implement `CreateCustomerUseCase` with required fields, owner verification, duplicate
   email handling, address validation, and active default.
-- [ ] 3.4 Implement `UpdateCustomerUseCase` with customer lookup, owner verification when needed,
+- [x] 3.4 Implement `UpdateCustomerUseCase` with customer lookup, owner verification when needed,
   full editable payload handling, and address collection replacement.
-- [ ] 3.5 Implement `GetCustomerUseCase` with missing-customer error mapping.
-- [ ] 3.6 Implement `SearchCustomersUseCase` with default active status, pagination defaults,
+- [x] 3.5 Implement `GetCustomerUseCase` with missing-customer error mapping.
+- [x] 3.6 Implement `SearchCustomersUseCase` with default active status, pagination defaults,
   page-size cap, and repository search input mapping.
-- [ ] 3.7 Implement `DeactivateCustomerUseCase` that persists `isActive=false` and is idempotent
+- [x] 3.7 Implement `DeactivateCustomerUseCase` that persists `isActive=false` and is idempotent
   for already inactive records when appropriate.
-- [ ] 3.8 Add use-case tests with in-memory repository doubles for owner missing, customer missing,
+- [x] 3.8 Add use-case tests with in-memory repository doubles for owner missing, customer missing,
   duplicate email, search defaults, address requirements, and deactivation.
 
 ## Implementation Details

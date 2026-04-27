@@ -22,17 +22,17 @@ lint runs for the affected workspaces.
 
 ## Subtasks
 
-- [ ] 8.1 Add component tests for customer form required fields, optional URL validation, address
-  add/remove behavior, and successful submit payload shape.
-- [ ] 8.2 Add component tests for owner combobox loading, empty, error, and selection states.
-- [ ] 8.3 Add component tests for customer list search, active default filter, inactive filter, all
-  filter, empty state, and row navigation.
-- [ ] 8.4 Add component tests for customer detail rendering and edit/deactivate actions.
-- [ ] 8.5 Add tests for deactivate confirmation dialog cancel/confirm behavior.
-- [ ] 8.6 Run `yarn workspace @crm/web test` and fix failures in customer-related tests.
-- [ ] 8.7 Run repository-level `yarn test`, `yarn typecheck`, and `yarn lint`.
-- [ ] 8.8 Document any remaining local setup requirement, such as Postgres via
-  `docker compose up -d postgres`, if integration verification needs it.
+- [x] 8.1 Add component tests for customer form required fields, optional URL validation, address
+      add/remove behavior, and successful submit payload shape.
+- [x] 8.2 Add component tests for owner combobox loading, empty, error, and selection states.
+- [x] 8.3 Add component tests for customer list search, active default filter, inactive filter, all
+      filter, empty state, and row navigation.
+- [x] 8.4 Add component tests for customer detail rendering and edit/deactivate actions.
+- [x] 8.5 Add tests for deactivate confirmation dialog cancel/confirm behavior.
+- [x] 8.6 Run `yarn workspace @crm/web test` and fix failures in customer-related tests.
+- [x] 8.7 Run repository-level `yarn test`, `yarn typecheck`, and `yarn lint`.
+- [x] 8.8 Document any remaining local setup requirement, such as Postgres via
+      `docker compose up -d postgres`, if integration verification needs it.
 
 ## Implementation Details
 

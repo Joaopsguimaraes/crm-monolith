@@ -40,7 +40,7 @@ const settingsNavigation = [
 ] as const;
 
 function isActivePath(pathname: string, to: string): boolean {
-  return pathname === to;
+  return pathname === to || pathname.startsWith(`${to}/`);
 }
 
 function isSettingsPath(pathname: string): boolean {

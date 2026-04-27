@@ -1,7 +1,8 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { User } from '../domain/user';
-import { UserNotFoundError } from './errors';
-import { USER_REPOSITORY, type UserRepository } from './ports/user-repository.port';
+import type { UserRepository } from './ports/user-repository.port';
+import { USER_REPOSITORY } from './ports/user-repository.token';
+import { UserNotFoundError } from './user-not-found.error';
 
 @Injectable()
 export class GetUserUseCase {

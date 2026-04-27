@@ -23,18 +23,18 @@ controller contracts, and owner list behavior without requiring production migra
 
 ## Subtasks
 
-- [ ] 5.1 Add customer domain tests for required fields, normalization, address city/state
+- [x] 5.1 Add customer domain tests for required fields, normalization, address city/state
   requirements, active default, and deactivation.
-- [ ] 5.2 Add mapper tests for customer, owner summary, address, and audit field mapping.
-- [ ] 5.3 Add use-case tests with repository doubles for create, update, get, search, and
+- [x] 5.2 Add mapper tests for customer, owner summary, address, and audit field mapping.
+- [x] 5.3 Add use-case tests with repository doubles for create, update, get, search, and
   deactivate.
-- [ ] 5.4 Add Users owner list tests for query validation, search behavior, limit cap, and response
+- [x] 5.4 Add Users owner list tests for query validation, search behavior, limit cap, and response
   shape.
-- [ ] 5.5 Add Customers controller tests with `@nestjs/testing` for all endpoint contracts.
-- [ ] 5.6 Verify API error mapping for unknown owner, missing customer, duplicate email, and invalid
+- [x] 5.5 Add Customers controller tests with `@nestjs/testing` for all endpoint contracts.
+- [x] 5.6 Verify API error mapping for unknown owner, missing customer, duplicate email, and invalid
   body/query fields.
-- [ ] 5.7 Run `yarn workspace @crm/api test` and fix failures in the customer/users test scope.
-- [ ] 5.8 Run `yarn workspace @crm/api typecheck` or the repository-level typecheck if required by
+- [x] 5.7 Run `yarn workspace @crm/api test` and fix failures in the customer/users test scope.
+- [x] 5.8 Run `yarn workspace @crm/api typecheck` or the repository-level typecheck if required by
   local scripts.
 
 ## Implementation Details

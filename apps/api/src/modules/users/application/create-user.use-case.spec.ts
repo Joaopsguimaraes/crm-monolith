@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { CreateUserUseCase } from './create-user.use-case';
-import { UserAlreadyExistsError } from './errors';
 import type { UserRepository } from './ports/user-repository.port';
+import { UserAlreadyExistsError } from './user-already-exists.error';
 
 describe('CreateUserUseCase', () => {
   let repository: UserRepository;
@@ -11,6 +11,7 @@ describe('CreateUserUseCase', () => {
     repository = {
       findById: () => Promise.resolve(null),
       findByEmail: () => Promise.resolve(null),
+      list: () => Promise.resolve([]),
       save: (user) => Promise.resolve(user),
     };
     useCase = new CreateUserUseCase(repository);

@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "commonjs",
   "scripts": {
-    "dev": "tsx watch src/main.ts",
+    "dev": "node --watch --require @swc-node/register src/main.ts",
     "start": "node dist/main.js",
     "build": "tsc -p tsconfig.build.json",
     "lint": "eslint .",
@@ -30,11 +30,12 @@
     "@crm/eslint-config": "workspace:*",
     "@crm/typescript-config": "workspace:*",
     "@nestjs/testing": "^11.0.20",
+    "@swc-node/register": "^1.10.10",
+    "@swc/core": "^1.10.18",
     "@types/express": "^5.0.1",
     "@types/node": "^22.15.2",
     "eslint": "^9.25.1",
     "supertest": "^7.1.0",
-    "tsx": "^4.19.4",
     "typescript": "^5.8.3",
     "vitest": "^3.1.2"
   }

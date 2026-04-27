@@ -3,7 +3,7 @@ import { useMutation } from '@tanstack/react-query';
 import { useMemo } from 'react';
 import { useForm } from 'react-hook-form';
 import { createUserFormSchema, type CreateUserFormValues } from '../model/user.schemas';
-import { createUser } from '../services/users-api';
+import { usersApi } from '../services/users-api';
 
 export function useCreateUserViewModel() {
   const form = useForm<CreateUserFormValues>({
@@ -15,7 +15,7 @@ export function useCreateUserViewModel() {
   });
 
   const mutation = useMutation({
-    mutationFn: createUser,
+    mutationFn: usersApi.createUser,
     onSuccess: () => {
       form.reset();
     },

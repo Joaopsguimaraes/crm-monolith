@@ -1,13 +1,10 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { randomUUID } from 'node:crypto';
 import { User } from '../domain/user';
-import { UserAlreadyExistsError } from './errors';
-import { USER_REPOSITORY, type UserRepository } from './ports/user-repository.port';
-
-export type CreateUserInput = {
-  name: string;
-  email: string;
-};
+import type { CreateUserInput } from './create-user.input';
+import { UserAlreadyExistsError } from './user-already-exists.error';
+import type { UserRepository } from './ports/user-repository.port';
+import { USER_REPOSITORY } from './ports/user-repository.token';
 
 @Injectable()
 export class CreateUserUseCase {

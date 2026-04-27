@@ -7,7 +7,7 @@ function getApiBaseUrl(): string {
 
 const apiBaseUrl = getApiBaseUrl();
 
-export class HttpError extends Error {
+class HttpError extends Error {
   constructor(
     message: string,
     public readonly status: number,
@@ -32,6 +32,10 @@ export async function httpClient<TResponse>(path: string, init?: RequestInit): P
   if (!response.ok) {
     const body = (await response.json().catch(() => null)) as { message?: string } | null;
     throw new HttpError(body?.message ?? 'Unexpected API error', response.status);
+  }
+
+  if (response.status === 204) {
+    return undefined as TResponse;
   }
 
   return response.json() as Promise<TResponse>;

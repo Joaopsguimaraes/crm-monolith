@@ -22,18 +22,18 @@ minimal `GET /users` endpoint that returns internal users for a customer owner c
 
 ## Subtasks
 
-- [ ] 1.1 Review the existing users domain, repository port, repository implementation, controller,
+- [x] 1.1 Review the existing users domain, repository port, repository implementation, controller,
   and module exports.
-- [ ] 1.2 Extend the users repository port with a list/search method suitable for owner selection.
-- [ ] 1.3 Implement owner lookup/list behavior in the TypeORM user repository with a conservative
+- [x] 1.2 Extend the users repository port with a list/search method suitable for owner selection.
+- [x] 1.3 Implement owner lookup/list behavior in the TypeORM user repository with a conservative
   default limit and search by name/email.
-- [ ] 1.4 Add a user list use case or equivalent application-layer method for `GET /users`.
-- [ ] 1.5 Add a small owner option response DTO or reuse the existing user DTO only if it does not
+- [x] 1.4 Add a user list use case or equivalent application-layer method for `GET /users`.
+- [x] 1.5 Add a small owner option response DTO or reuse the existing user DTO only if it does not
   expose unnecessary fields.
-- [ ] 1.6 Add `GET /users` to `UsersController` with Zod query validation for `search` and `limit`.
-- [ ] 1.7 Export the users repository/owner lookup provider from `UsersModule` so `CustomersModule`
+- [x] 1.6 Add `GET /users` to `UsersController` with Zod query validation for `search` and `limit`.
+- [x] 1.7 Export the users repository/owner lookup provider from `UsersModule` so `CustomersModule`
   can validate submitted `ownerId` values.
-- [ ] 1.8 Add or update tests for user listing, search, limit handling, and existing user lookup.
+- [x] 1.8 Add or update tests for user listing, search, limit handling, and existing user lookup.
 
 ## Implementation Details
 

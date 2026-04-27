@@ -1,9 +1,9 @@
 import type { User } from '../../domain/user';
-
-export const USER_REPOSITORY = Symbol('USER_REPOSITORY');
+import type { ListUsersInput } from './list-users.input';
 
 export type UserRepository = {
   findById(id: string): Promise<User | null>;
   findByEmail(email: string): Promise<User | null>;
+  list(input?: ListUsersInput): Promise<User[]>;
   save(user: User): Promise<User>;
 };

@@ -1,4 +1,7 @@
 import { createRouter } from '@tanstack/react-router';
+import { customerCreateRoute } from '@/routes/customer-create-route';
+import { customerDetailRoute } from '@/routes/customer-detail-route';
+import { customerEditRoute } from '@/routes/customer-edit-route';
 import { customersRoute } from '@/routes/customers-route';
 import { homeRoute } from '@/routes/home-route';
 import { personsRoute } from '@/routes/persons-route';
@@ -13,6 +16,9 @@ import { settingsUsersRoute } from '@/routes/settings-users-route';
 const routeTree = rootRoute.addChildren([
   homeRoute,
   customersRoute,
+  customerCreateRoute,
+  customerDetailRoute,
+  customerEditRoute,
   personsRoute,
   salesRoute,
   prospectRoute,

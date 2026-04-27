@@ -22,21 +22,21 @@ detail, create, edit, owner selection, and deactivation workflows.
 
 ## Subtasks
 
-- [ ] 6.1 Create `apps/web/src/features/customers` with `model`, `services`, `view-model`, and
+- [x] 6.1 Create `apps/web/src/features/customers` with `model`, `services`, `view-model`, and
   `views` folders following existing feature conventions.
-- [ ] 6.2 Implement Zod schemas and TypeScript types for customer summary, detail, address, owner
+- [x] 6.2 Implement Zod schemas and TypeScript types for customer summary, detail, address, owner
   option, create/edit form input, search query, and status filter.
-- [ ] 6.3 Implement customer API service functions for list, create, detail, update, and deactivate
+- [x] 6.3 Implement customer API service functions for list, create, detail, update, and deactivate
   using the shared HTTP client.
-- [ ] 6.4 Implement users API support for owner option listing if the existing users service does
+- [x] 6.4 Implement users API support for owner option listing if the existing users service does
   not already expose it.
-- [ ] 6.5 Define TanStack Query keys for customer lists, customer details, customer mutations, and
+- [x] 6.5 Define TanStack Query keys for customer lists, customer details, customer mutations, and
   owner options.
-- [ ] 6.6 Implement view-model hooks for customer list/search/filter/pagination, detail loading,
+- [x] 6.6 Implement view-model hooks for customer list/search/filter/pagination, detail loading,
   form submit, owner options, and deactivate action.
-- [ ] 6.7 Add schema tests for required fields, optional URL validation, address arrays, status
+- [x] 6.7 Add schema tests for required fields, optional URL validation, address arrays, status
   filters, and response parsing.
-- [ ] 6.8 Add hook/service tests where existing testing patterns support query-client behavior.
+- [x] 6.8 Add hook/service tests where existing testing patterns support query-client behavior.
 
 ## Implementation Details
 

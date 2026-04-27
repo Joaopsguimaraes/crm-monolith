@@ -1,26 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
-import { z } from 'zod';
 import type { User } from '../domain/user';
-
-export const createUserSchema = z.object({
-  name: z.string().trim().min(1).max(120),
-  email: z
-    .string()
-    .trim()
-    .email()
-    .max(180)
-    .transform((email) => email.toLowerCase()),
-});
-
-export type CreateUserBody = z.infer<typeof createUserSchema>;
-
-export class CreateUserDto {
-  @ApiProperty({ type: String, example: 'Ada Lovelace' })
-  name!: string;
-
-  @ApiProperty({ type: String, example: 'ada@example.com' })
-  email!: string;
-}
 
 export class UserResponseDto {
   @ApiProperty({ type: String, example: '22d9f721-ef4c-44fb-b106-927e7db8348d' })

@@ -24,23 +24,23 @@ entities, mapper, and persistence repository ready for use cases.
 
 ## Subtasks
 
-- [ ] 2.1 Create the `apps/api/src/modules/customers` folder structure matching the existing users
-  module layering.
-- [ ] 2.2 Implement `Customer` domain behavior for creation, required fields, active default,
-  updates, address replacement, and deactivation.
-- [ ] 2.3 Implement `CustomerAddress` domain behavior with required `city` and `state` validation.
-- [ ] 2.4 Add customer application errors for missing customer, missing owner, duplicate email, and
-  invalid domain input.
-- [ ] 2.5 Define the `CustomerRepository` port with `findById`, `findByEmail`, `search`, and `save`.
-- [ ] 2.6 Add `CustomerOrmEntity` with core fields, owner relation, `is_active`, and audit columns.
-- [ ] 2.7 Add `CustomerAddressOrmEntity` with customer relation, required city/state, and optional
-  address fields.
-- [ ] 2.8 Implement the TypeORM mapper between domain objects and ORM entities, including owner
-  summary fields and address collections.
-- [ ] 2.9 Implement the TypeORM customer repository with save, detail lookup, email lookup, and
-  paginated search with status filtering.
-- [ ] 2.10 Add focused domain and mapper tests for trimming, defaults, deactivation, address
-  validation, and relation mapping.
+- [x] 2.1 Create the `apps/api/src/modules/customers` folder structure matching the existing users
+      module layering.
+- [x] 2.2 Implement `Customer` domain behavior for creation, required fields, active default,
+      updates, address replacement, and deactivation.
+- [x] 2.3 Implement `CustomerAddress` domain behavior with required `city` and `state` validation.
+- [x] 2.4 Add customer application errors for missing customer, missing owner, duplicate email, and
+      invalid domain input.
+- [x] 2.5 Define the `CustomerRepository` port with `findById`, `findByEmail`, `search`, and `save`.
+- [x] 2.6 Add `CustomerOrmEntity` with core fields, owner relation, `is_active`, and audit columns.
+- [x] 2.7 Add `CustomerAddressOrmEntity` with customer relation, required city/state, and optional
+      address fields.
+- [x] 2.8 Implement the TypeORM mapper between domain objects and ORM entities, including owner
+      summary fields and address collections.
+- [x] 2.9 Implement the TypeORM customer repository with save, detail lookup, email lookup, and
+      paginated search with status filtering.
+- [x] 2.10 Add focused domain and mapper tests for trimming, defaults, deactivation, address
+      validation, and relation mapping.
 
 ## Implementation Details
 

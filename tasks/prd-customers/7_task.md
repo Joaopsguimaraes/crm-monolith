@@ -25,20 +25,20 @@ addresses, and deactivate confirmation using existing shadcn/ui primitives.
 
 ## Subtasks
 
-- [ ] 7.1 Add customer routes for list, detail, create, and edit using TanStack Router.
-- [ ] 7.2 Update `app/router.tsx` to include customer routes and make the customer list the primary
+- [x] 7.1 Add customer routes for list, detail, create, and edit using TanStack Router.
+- [x] 7.2 Update `app/router.tsx` to include customer routes and make the customer list the primary
   app workflow.
-- [ ] 7.3 Build the customer list view with search input, status filter, pagination controls, loading
+- [x] 7.3 Build the customer list view with search input, status filter, pagination controls, loading
   state, empty state, error state, and row navigation.
-- [ ] 7.4 Build customer detail view with owner summary, contact information, social/website links,
+- [x] 7.4 Build customer detail view with owner summary, contact information, social/website links,
   addresses, status badge, audit timestamps, edit action, and deactivate action.
-- [ ] 7.5 Build customer create/edit form with React Hook Form, Zod resolver, owner combobox,
+- [x] 7.5 Build customer create/edit form with React Hook Form, Zod resolver, owner combobox,
   optional fields, and dynamic address sections.
-- [ ] 7.6 Add deactivate confirmation dialog using existing alert-dialog primitives and mutation
+- [x] 7.6 Add deactivate confirmation dialog using existing alert-dialog primitives and mutation
   state handling.
-- [ ] 7.7 Ensure all labels, errors, buttons, keyboard focus states, and responsive layouts meet the
+- [x] 7.7 Ensure all labels, errors, buttons, keyboard focus states, and responsive layouts meet the
   PRD accessibility expectations.
-- [ ] 7.8 Run the web app locally and inspect desktop/mobile layouts for overlap, unreadable text,
+- [x] 7.8 Run the web app locally and inspect desktop/mobile layouts for overlap, unreadable text,
   broken form states, and route navigation issues.
 
 ## Implementation Details

@@ -27,7 +27,16 @@ const routeTitles = [
 ] as const;
 
 function getRouteTitle(pathname: string): (typeof routeTitles)[number] {
-  return routeTitles.find((route) => route.path === pathname) ?? routeTitles[0];
+  const exactRoute = routeTitles.find((route) => route.path === pathname);
+
+  if (exactRoute !== undefined) {
+    return exactRoute;
+  }
+
+  return (
+    routeTitles.find((route) => route.path !== '/' && pathname.startsWith(`${route.path}/`)) ??
+    routeTitles[0]
+  );
 }
 
 export function AppHeader(): React.ReactElement {

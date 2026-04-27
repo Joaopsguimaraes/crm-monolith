@@ -1,12 +1,5 @@
 import { Email } from './email.vo';
-
-export type UserProps = {
-  id: string;
-  name: string;
-  email: Email;
-  createdAt: Date;
-  updatedAt: Date;
-};
+import type { UserProps } from './user.props';
 
 export class User {
   private constructor(private readonly props: UserProps) {}

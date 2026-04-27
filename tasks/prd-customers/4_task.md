@@ -23,19 +23,19 @@ customer entities registered in TypeORM and Swagger-compatible response contract
 
 ## Subtasks
 
-- [ ] 4.1 Create `CustomersController` and wire each route to the matching use case.
-- [ ] 4.2 Map application errors to HTTP responses: validation errors, missing owner, missing
+- [x] 4.1 Create `CustomersController` and wire each route to the matching use case.
+- [x] 4.2 Map application errors to HTTP responses: validation errors, missing owner, missing
   customer, and duplicate email.
-- [ ] 4.3 Add response DTOs for customer summaries, customer details, addresses, owner summary, and
+- [x] 4.3 Add response DTOs for customer summaries, customer details, addresses, owner summary, and
   pagination metadata.
-- [ ] 4.4 Return `204 No Content` from `DELETE /customers/:id` after successful deactivation.
-- [ ] 4.5 Create `CustomersModule` with TypeORM entity registration, repository provider, use cases,
+- [x] 4.4 Return `204 No Content` from `DELETE /customers/:id` after successful deactivation.
+- [x] 4.5 Create `CustomersModule` with TypeORM entity registration, repository provider, use cases,
   and `UsersModule` import.
-- [ ] 4.6 Register `CustomersModule` and customer entities in the API app module/configuration used
+- [x] 4.6 Register `CustomersModule` and customer entities in the API app module/configuration used
   by TypeORM.
-- [ ] 4.7 Add structured NestJS logs for create, update, deactivate, and unexpected repository
+- [x] 4.7 Add structured NestJS logs for create, update, deactivate, and unexpected repository
   errors without logging full sensitive payloads.
-- [ ] 4.8 Manually verify endpoint contracts through controller tests or direct local calls once the
+- [x] 4.8 Manually verify endpoint contracts through controller tests or direct local calls once the
   API test harness is available.
 
 ## Implementation Details

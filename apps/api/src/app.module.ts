@@ -1,6 +1,9 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { env } from './config/env';
+import { CustomersModule } from './modules/customers/customers.module';
+import { CustomerAddressOrmEntity } from './modules/customers/infra/persistence/typeorm/customer-address.orm-entity';
+import { CustomerOrmEntity } from './modules/customers/infra/persistence/typeorm/customer.orm-entity';
 import { HealthModule } from './modules/health/health.module';
 import { UsersModule } from './modules/users/users.module';
 import { UserOrmEntity } from './modules/users/infra/persistence/typeorm/user.orm-entity';
@@ -14,11 +17,12 @@ import { UserOrmEntity } from './modules/users/infra/persistence/typeorm/user.or
       username: env.DATABASE_USER,
       password: env.DATABASE_PASSWORD,
       database: env.DATABASE_NAME,
-      entities: [UserOrmEntity],
+      entities: [UserOrmEntity, CustomerOrmEntity, CustomerAddressOrmEntity],
       synchronize: true,
     }),
     HealthModule,
     UsersModule,
+    CustomersModule,
   ],
 })
 export class AppModule {}
